@@ -140,7 +140,10 @@ dmypy.json
 # 自己的文件
 pic/
 reports/
-data/
+# data 目录：输入数据(csv/md)入库，运行产物(log/大明细)不入库
+data/*
+!data/*.csv
+!data/*.md
 
 # 其他
 .vscode/

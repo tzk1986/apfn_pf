@@ -1,0 +1,5 @@
+remark,orderAmount,accountType,accountBalanceId,merchantId,userId,welfareId,requireAmount,actualAmount,discountAmount,welfareAmount,channelTypeList
+None,"1",1,"4619d6b21e244c8db26d0e6d0439966c","2021040701","USERg100956702",None,"1",1,0,0,None
+None,"1",1,"0eceb3cc8bb1466fbb3d716778079947","2021040701","USERg100960144",None,"1",1,0,0,None
+None,"1",1,"b277e4fac4d721a59ef3eb5061b8aa1d","2021040701","USER11a30eaf29651779f6fd890da52dabaf",None,"1",1,0,0,None
+null,"0.1",1,"4619d6b21e244c8db26d0e6d0439966c","2021040701","USERg100956702",null,"0.1",0.1,0,0,null

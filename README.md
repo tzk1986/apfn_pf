@@ -21,7 +21,7 @@ pip install -r requirements.txt   # locust==2.16.0、locust-plugins==0.10.0
 | `locustfile22.py` | 22 环境脚本，**UTF-16 LE 编码**（Windows 下 locust 直接跑会出错，需转 UTF-8 另存） |
 | `testdata.py` | faker 生成测试用户 CSV（`./data/*.csv`） |
 | `tools/` | 辅助模块：`loader.py` / `csvreader_cn.py`（CSV 读取）、`data_factory.py`（注册数据）、`bandwidth.py`（带宽统计） |
-| `data/` | 测试数据与运行产物，**被 .gitignore 整体忽略**，换机器需按 §3.1 重建 |
+| `data/` | 测试数据与运行产物：**输入数据（*.csv）与基线/核查文档（*.md）已入库**，克隆即用；日志与大体量产物仍被 .gitignore 忽略 |
 | `reports/` | locust HTML 报告输出目录 |
 | `Pay5瓶颈分析报告_*.md` | 历次压测分析报告（12-16、12-17 上午、12-17 优化对比） |
 
@@ -41,7 +41,7 @@ pip install -r requirements.txt   # locust==2.16.0、locust-plugins==0.10.0
 - 判定：`errCode==0 且 message==调用成功` 记成功，其余记失败并写入明细 CSV（`utf-8-sig`）
 - 结果聚合：`quitting` 事件打印"状态|errCode|message"计数
 
-### 3.1 数据文件（`data/` 不入库，需自建）
+### 3.1 数据文件（已入库，克隆即用）
 
 | 文件 | 格式 | 说明 |
 |---|---|---|
